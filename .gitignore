@@ -1,0 +1,16 @@
+# Log files produced by mcp_proxy.py
+mcp_proxy_*.log
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS noise
+.DS_Store
+Thumbs.db
